@@ -1,0 +1,16 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/:match*",
+            "destination": "https://api.htx.com/:match*"
+        },
+        {
+            "source": "/cg/:match*",
+            "destination": "https://api.coingecko.com/api/v3/:match*"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}
